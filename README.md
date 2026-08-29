@@ -13,7 +13,7 @@
 I'm a junior full-stack developer from Quito, Ecuador. I enjoy both development and security. I see development as a craft, so I spend a good amount of time making sure design and branding actually look good, though my main preference is working on the logic side (the backend).
 
 - 🌱 I’m currently learning more about AppSec and Backend Architecture.
-- 🌐 You can browse all my repos more easily on my [portfolio](https://www.kevint.dev/).
+- 🌐 You can browse all my repos more easily on my <a href="https://www.kevint.dev/" target="_blank">portfolio</a>.
 
 ---
 
@@ -28,10 +28,10 @@ I'm a junior full-stack developer from Quito, Ecuador. I enjoy both development 
 ### Connect with me 🍺
 
 <div align="center">
-  <a href="https://www.kevint.dev/"><strong>🌐 Portfolio</strong></a> &nbsp;&nbsp;|&nbsp;&nbsp;
-  <a href="https://www.linkedin.com/in/kevintdev/"><strong>💼 LinkedIn</strong></a> &nbsp;&nbsp;|&nbsp;&nbsp;
-  <a href="https://www.instagram.com/kevintdev.dev"><strong>📸 Instagram</strong></a> &nbsp;&nbsp;|&nbsp;&nbsp;
-  <a href="https://www.x.com/kevintdev"><strong>✖️ X</strong></a>
+  <a href="https://www.kevint.dev/" target="_blank"><strong>🌐 Portfolio</strong></a> &nbsp;&nbsp;|&nbsp;&nbsp;
+  <a href="https://www.linkedin.com/in/kevintdev/" target="_blank"><strong>💼 LinkedIn</strong></a> &nbsp;&nbsp;|&nbsp;&nbsp;
+  <a href="https://www.instagram.com/kevintdev.dev" target="_blank"><strong>📸 Instagram</strong></a> &nbsp;&nbsp;|&nbsp;&nbsp;
+  <a href="https://www.x.com/kevintdev" target="_blank"><strong>✖️ X</strong></a>
 </div>
 
 ---
